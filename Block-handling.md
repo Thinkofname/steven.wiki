@@ -10,3 +10,7 @@
 - Need to be able to update a block based on its position in the world (e.g. stairs, vines)
 
 # Ideas
+
+- Trait objects
+
+    Wont work due to lack of downcasting and ability to use generics.
