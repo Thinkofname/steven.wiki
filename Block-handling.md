@@ -14,3 +14,7 @@
 - Trait objects
 
     Wont work due to lack of downcasting and ability to use generics.
+
+- Enum abuse?
+
+    Might not be very efficient but does allow us to match on blocks
