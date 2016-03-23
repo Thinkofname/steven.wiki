@@ -8,3 +8,5 @@
 - Properties can be enums, bools or ints (currently).
 - 'Static properties' like hardness, solidness etc
 - Need to be able to update a block based on its position in the world (e.g. stairs, vines)
+
+# Ideas
