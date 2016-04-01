@@ -1,5 +1,16 @@
 # Table of contents
 * [Compiling on OS X](#compiling-on-os-x)
+* [Compiling on Linux](#compiling-on-linux)
+
+# Compiling on Linux
+
+## Installing dependencies
+
+Install openssl and sdl2 (with headers) via your distro's package manager. (Packages with headers generally end with `-dev`)
+
+## Compiling
+
+`cargo run --release`
 
 # Compiling on OS X
 ## Installing dependencies
@@ -31,3 +42,7 @@ or add the variables directly to the command:
 LIBRARY_PATH="$LIBRARY_PATH:/usr/local/lib" OPENSSL_INCLUDE_DIR=`brew --prefix openssl`/include OPENSSL_LIB_DIR=`brew --prefix openssl`/lib cargo build --release
 ```
 Note: If you're not using homebrew you probably don't need to set the environment variables.
+
+# Compiling on Windows (Mingw)
+
+# Compiling on Windows (MSVC)
