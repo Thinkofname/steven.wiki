@@ -1,4 +1,4 @@
-# Table of content
+# Table of contents
 * [Compiling on OS X](#compiling-on-os-x)
 
 # Compiling on OS X
