@@ -1,6 +1,8 @@
 # Table of contents
 * [Compiling on OS X](#compiling-on-os-x)
 * [Compiling on Linux](#compiling-on-linux)
+* [Compiling on Windows (Mingw)](#compiling-on-windows-mingw)
+* [Compiling on Windows (MSVC)](#compiling-on-windows-msvc)
 
 # Compiling on Linux
 
