@@ -13,7 +13,7 @@ Install openssl and sdl2 (with headers) via your distro's package manager. (Pack
 ## Compiling
 
 ```bash
-cargo run --release`
+cargo run --release
 ```
 
 # Compiling on OS X
