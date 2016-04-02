@@ -11,11 +11,14 @@
 Install openssl and sdl2 (with headers) via your distro's package manager. (Packages with headers generally end with `-dev`)
 
 ## Compiling
-
+Compile and run:
 ```bash
 cargo run --release
 ```
-
+Just compile:
+```bash
+cargo build --release
+```
 # Compiling on OS X
 ## Installing dependencies
 Compiling Steven requires a working rust installation(currently only nightly), openssl and sdl2, installing this is easiest with [homebrew](http://brew.sh/).
@@ -23,6 +26,10 @@ Compiling Steven requires a working rust installation(currently only nightly), o
 The easiest way to install a nightly version of rust is probably by using multirust, to install multirust issue the command:
 ```bash
 brew install multirust
+```
+Set the default rust version:
+```bash
+multirust default nightly
 ```
 ### Installing dependencies with homebrew
 To install openssl and sdl2 issue these commands:
@@ -47,6 +54,28 @@ LIBRARY_PATH="$LIBRARY_PATH:/usr/local/lib" OPENSSL_INCLUDE_DIR=`brew --prefix o
 ```
 Note: If you're not using homebrew you probably don't need to set the environment variables.
 
-# Compiling on Windows (Mingw)
-
+# Compiling on Windows (Mingw + MSYS2)
+## Installing dependencies
+Follow the instructions at https://msys2.github.io to install msys and mingw, when thats done you want to install the dependencies for steven and multirust:
+```bash
+pacman -S git tar mingw-w64-x86_64-openssl mingw-w64-x86_64-SDL2 mingw-w64-x86_64-gcc
+```
+When thats done follow the instructions to install multirust from [here](https://github.com/brson/multirust).  
+Set the default rust version:
+```bash
+multirust default nightly
+```
+Clone the git repo:
+```bash
+git clone git@github.com:Thinkofname/steven-rust.git
+```
+## Compiling
+Compile and run:
+```bash
+cargo run --release
+```
+Just compile:
+```bash
+cargo build --release
+```
 # Compiling on Windows (MSVC)
