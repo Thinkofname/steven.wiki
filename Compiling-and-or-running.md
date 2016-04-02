@@ -60,14 +60,15 @@ Follow the instructions at https://msys2.github.io to install msys and mingw, wh
 ```bash
 pacman -S git tar mingw-w64-x86_64-openssl mingw-w64-x86_64-SDL2 mingw-w64-x86_64-gcc
 ```
-When thats done follow the instructions to install multirust from [here](https://github.com/brson/multirust).  
-Set the default rust version:
-```bash
-multirust default nightly
-```
 Clone the git repo:
 ```bash
 git clone git@github.com:Thinkofname/steven-rust.git
+```
+
+When thats done follow the instructions to install multirust from [here](https://github.com/brson/multirust).  
+Then change into the directory and then set multirust to use nightly for the project.
+```bash
+multirust override nightly
 ```
 ## Compiling
 Compile and run:
