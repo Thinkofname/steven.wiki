@@ -6,6 +6,14 @@
 
 # Compiling on Linux
 
+`steven-rust` depends on `nightly`. An easy way to manage multiple Rust toolchains is [`multirust`](https://github.com/brson/multirust). You can find installation instructions for `multirust` can be found in the [README](https://github.com/brson/multirust#quick-installation).
+
+Next go into the `steven-rust` directory and run the following command
+
+```sh
+multirust override nightly
+```
+
 ## Installing dependencies
 
 Install openssl and sdl2 (with headers) via your distro's package manager. (Packages with headers generally end with `-dev`)
